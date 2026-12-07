@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="stylesheet" href="/src/assets/style.css" />
+    <link rel="stylesheet" href="/src/assets/main.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>menu-3d</title>
 
@@ -17,27 +17,31 @@
 </script>
   </head>
   <body>
+    
     <div class="container">
-      <aside id="panel kiri" aria-live="polite">
+      <aside id="panel-kiri" aria-live="polite">
         <p id="kategori"></p>
         <h2 id="nama"></h2>
         <p id="harga"></p>
         <p id="deskripsi"></p>
         <p id="bahan"></p>
-
         <div class="tombol">
           <button id="btn-prev" type="button">‹ Sebelumnya</button>
           <button id="btn-next" type="button">Berikutnya ›</button>
         </div>
-      </aside>  
-      <aside id="panel kanan" aria-live="polite">
-        
       </aside>
+
+      <div id="panel-kanan">
+        <div id="kanvas"></div>
+        <div class="dots" id="dots"></div>
+        <div class="loading" id="loading">Memuat menu…</div>
+        <div class="error" id="error" hidden>Browser kamu tidak mendukung WebGL.</div>
+      </div>
     </div>
     
 
-    <script type="module" src="/src/assets/panel.js"></script>
     <script type="module" src="/src/data/menus.js"></script>
+    <script type="module" src="/src/assets/panel.js"></script>
     <script type="module" src="/src/scene/createScene.js"></script>
     <script type="module" src="/src/scene/menuCard.js"></script>
     <script type="module" src="/src/main.js"></script>

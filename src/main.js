@@ -1,3 +1,4 @@
+import './assets/main.css';
 import { menus } from './data/menus.js';
 import { initPanel } from './assets/panel.js';
 import { initScene } from './scene/createScene.js';
