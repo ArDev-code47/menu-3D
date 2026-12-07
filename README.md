@@ -27,3 +27,4 @@ Dikerjakan oleh Orang A untuk fitur F2, F7, F8, dan F9. File ini berisi pembuata
 7. src/main.js
 
 Dikerjakan berdua (Orang A dan Orang B) untuk fitur F4 dan F8. File ini berisi variabel activeIndex, pemanggilan initScene(container, menus, { onSelect }) dan initPanel(...), serta satu fungsi setActive(i) yang mengubah index dengan wrap-around (setelah menu terakhir kembali ke menu pertama, dan sebaliknya) lalu memanggil scene.goTo(i) dan panel.render(i). File ini juga memuat listener keyboard untuk panah kiri dan kanan.
+
