@@ -89,10 +89,19 @@ body {
   transition: opacity var(--fade) ease;
 }
 
-/* Kelas ini ditambah/dihapus lewat JS untuk efek fade saat ganti menu */
-#panel-kiri.fade-out p,
-#panel-kiri.fade-out h2 {
-  opacity: 0;
+/* Efek fade saat ganti menu */
+#panel-kiri.fade-in p,
+#panel-kiri.fade-in h2 {
+  animation: panel-fade var(--fade) ease;
+}
+
+@keyframes panel-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 #kategori {

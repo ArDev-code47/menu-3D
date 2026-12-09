@@ -1,14 +1,14 @@
-1. index.html
+1. index.html (Done)
 
 Dikerjakan oleh Orang B untuk fitur F3 dan F6. File ini berisi kerangka halaman, yaitu header atau logo, elemen <aside> sebagai panel keterangan (dengan atribut aria-live), elemen <div> sebagai kontainer kanvas, dan tag <script type="module" src="/src/main.js">.
 
 
 
-2. src/styles/main.css
+2. src/styles/main.css (Done)
 
 Dikerjakan oleh Orang B untuk fitur F6. File ini berisi tema gelap hangat (latar #14110f dengan aksen emas atau oranye), layout dua kolom pada lebar 1024 px ke atas (panel 40% di kiri, kanvas 60% di kanan) yang bertumpuk vertikal di bawah 1024 px, pengaturan font dengan teks minimal 16 px, gaya fokus tombol, aturan prefers-reduced-motion, dan efek fade teks selama 250 ms.
 
-1. src/data/menus.js
+3. src/data/menus.js (Done)
 
 Dikerjakan oleh Orang B untuk fitur F5. File ini berisi export const menus = [...] dengan 6 sampai 8 objek menu. Setiap objek memiliki field id, nama, kategori, harga, deskripsi, bahan, dan gambar.
 
